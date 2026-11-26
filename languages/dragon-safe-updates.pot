@@ -1,0 +1,2919 @@
+# Copyright (C) 2026 Dragon Core
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dragon Safe Updates 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dragon-safe-updates\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-15T11:21:35+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: dragon-safe-updates\n"
+
+#. Plugin Name of the plugin
+#: dragon-safe-updates.php
+#: admin/views/page.php:15
+#: includes/class-admin.php:85
+#: includes/class-installer.php:283
+msgid "Dragon Safe Updates"
+msgstr ""
+
+#. Description of the plugin
+#: dragon-safe-updates.php
+msgid "Snapshots every plugin and theme update, tests the site afterwards, and rolls the update back automatically when the test shows real breakage."
+msgstr ""
+
+#. Author of the plugin
+#: dragon-safe-updates.php
+msgid "Dragon Core"
+msgstr ""
+
+#. Author URI of the plugin
+#: dragon-safe-updates.php
+msgid "https://dragoncore.ltd"
+msgstr ""
+
+#: admin/views/history.php:24
+#: admin/views/history.php:141
+#: includes/class-admin.php:176
+msgid "Verdict"
+msgstr ""
+
+#: admin/views/history.php:26
+msgid "Any verdict"
+msgstr ""
+
+#: admin/views/history.php:34
+msgid "Type"
+msgstr ""
+
+#: admin/views/history.php:36
+msgid "Plugins and themes"
+msgstr ""
+
+#: admin/views/history.php:44
+#: admin/views/history.php:140
+msgid "Started from"
+msgstr ""
+
+#: admin/views/history.php:46
+msgid "Anywhere"
+msgstr ""
+
+#: admin/views/history.php:54
+msgid "From"
+msgstr ""
+
+#: admin/views/history.php:57
+msgid "To"
+msgstr ""
+
+#: admin/views/history.php:60
+msgid "Filter"
+msgstr ""
+
+#: admin/views/history.php:61
+msgid "Clear"
+msgstr ""
+
+#. translators: 1: package slug, 2: snapshot version.
+#: admin/views/history.php:70
+msgid "Changes since %1$s %2$s"
+msgstr ""
+
+#. translators: 1: e.g. "3 files added", 2: e.g. "1 file removed".
+#: admin/views/history.php:87
+msgid "%1$s, %2$s."
+msgstr ""
+
+#. translators: %s: number of files added.
+#: admin/views/history.php:91
+msgid "%s file added"
+msgid_plural "%s files added"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files removed.
+#: admin/views/history.php:98
+msgid "%s file removed"
+msgid_plural "%s files removed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of changed files that were not rendered.
+#: admin/views/history.php:116
+msgid "%s more changed file is not shown (binary, too large, or past the display cap)."
+msgid_plural "%s more changed files are not shown (binary, too large, or past the display cap)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/history.php:124
+msgid "Close"
+msgstr ""
+
+#: admin/views/history.php:130
+msgid "No updates recorded yet"
+msgstr ""
+
+#: admin/views/history.php:131
+msgid "Once a plugin or theme updates - from this screen, the Plugins screen, WP-CLI or an automatic update - what happened is recorded here."
+msgstr ""
+
+#: admin/views/history.php:138
+#: admin/views/settings.php:197
+#: admin/views/updates.php:71
+msgid "Package"
+msgstr ""
+
+#: admin/views/history.php:139
+#: admin/views/settings.php:198
+#: admin/views/snapshots.php:72
+#: admin/views/snapshots.php:167
+#: admin/views/updates.php:72
+msgid "Version"
+msgstr ""
+
+#: admin/views/history.php:142
+msgid "When"
+msgstr ""
+
+#: admin/views/history.php:143
+msgid "Who"
+msgstr ""
+
+#. translators: 1: version before the update, 2: version after it.
+#: admin/views/history.php:157
+#: admin/views/updates.php:112
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: admin/views/history.php:167
+msgid "reduced confidence"
+msgstr ""
+
+#: admin/views/history.php:176
+msgid "Details"
+msgstr ""
+
+#: admin/views/history.php:183
+#: includes/class-admin.php:175
+#: includes/class-admin.php:221
+msgid "Probes"
+msgstr ""
+
+#: admin/views/history.php:187
+#: admin/views/probes.php:32
+msgid "Target"
+msgstr ""
+
+#: admin/views/history.php:188
+msgid "Status"
+msgstr ""
+
+#: admin/views/history.php:189
+msgid "Markers"
+msgstr ""
+
+#: admin/views/history.php:190
+msgid "Time"
+msgstr ""
+
+#: admin/views/history.php:191
+msgid "Flags"
+msgstr ""
+
+#. translators: %s: duration in milliseconds.
+#: admin/views/history.php:209
+msgid "%s ms"
+msgstr ""
+
+#: admin/views/history.php:222
+msgid "Hard failures"
+msgstr ""
+
+#: admin/views/history.php:231
+msgid "Soft flags"
+msgstr ""
+
+#: admin/views/history.php:240
+msgid "Notes"
+msgstr ""
+
+#: admin/views/history.php:249
+msgid "Tables not snapshotted"
+msgstr ""
+
+#: admin/views/history.php:263
+msgid "This update looked slower - diagnose with Dragon Speed Doctor."
+msgstr ""
+
+#: admin/views/history.php:269
+msgid "Change-risk signals"
+msgstr ""
+
+#: admin/views/history.php:271
+#: includes/class-admin.php:188
+msgid "No risk signals."
+msgstr ""
+
+#: admin/views/history.php:287
+msgid "Options this update touched"
+msgstr ""
+
+#: admin/views/history.php:292
+msgid "changed or removed"
+msgstr ""
+
+#: admin/views/history.php:298
+msgid "added"
+msgstr ""
+
+#: admin/views/history.php:304
+msgid "changed during the update, not restored"
+msgstr ""
+
+#: admin/views/history.php:314
+msgid "The options backup for this update could not be used: it failed its integrity check, or it was encrypted with a key this site no longer has. No option was restored. Files and tables were not affected."
+msgstr ""
+
+#: admin/views/history.php:317
+msgid "Safe Updates could not read this site's WordPress core files to check which options are WordPress's own, so the automatic rollback left every option as it is. The ones that are not WordPress's own, and that this update changed, can be ticked below to put back by hand; the rest are listed for information only."
+msgstr ""
+
+#: admin/views/history.php:319
+msgid "Safe Updates could not read this site's WordPress core files to check which options are WordPress's own, so the automatic rollback left every option as it is. They are listed for information only."
+msgstr ""
+
+#: admin/views/history.php:322
+msgid "These belong to WordPress itself or could not be shown by name to be this package's own, so the automatic rollback left them as they are. The ones that are not WordPress's own, and that this update changed, can be ticked below to put back by hand. WordPress's own options and any option the update added are listed for information only and cannot be restored from this screen."
+msgstr ""
+
+#: admin/views/history.php:324
+msgid "These belong to WordPress itself or could not be shown by name to be this package's own, so the automatic rollback left them as they are. They are listed for information only."
+msgstr ""
+
+#: admin/views/history.php:329
+msgid "Only option names are listed. Values are never shown on this screen."
+msgstr ""
+
+#: admin/views/history.php:333
+msgid "Tables this update touched"
+msgstr ""
+
+#: admin/views/history.php:338
+msgid "Restore steps"
+msgstr ""
+
+#: admin/views/history.php:353
+#: admin/views/snapshots.php:108
+msgid "This site writes files over FTP or SSH, so restoring a snapshot by hand is not available here. Automatic rollback during an update still works, because the updater has already made that connection."
+msgstr ""
+
+#: admin/views/history.php:359
+msgid "Roll back"
+msgstr ""
+
+#. translators: %s: package slug.
+#: admin/views/history.php:369
+msgid "This puts %s back to the files in the snapshot taken before the update, then probe-tests the site again. The version you are leaving is held back, so Safe Updates will not install it again until you clear the hold."
+msgstr ""
+
+#. translators: %s: list of table names.
+#: admin/views/history.php:382
+msgid "Also restore this package's tables (%s)"
+msgstr ""
+
+#: admin/views/history.php:392
+msgid "Options to put back (all off by default)"
+msgstr ""
+
+#: admin/views/history.php:402
+#: admin/views/notice-rollback-failed.php:42
+msgid "Roll back now"
+msgstr ""
+
+#: admin/views/history.php:411
+msgid "Re-test"
+msgstr ""
+
+#: admin/views/history.php:415
+msgid "View changes"
+msgstr ""
+
+#: admin/views/notice-level.php:16
+msgid "Safe Updates is running with reduced protection"
+msgstr ""
+
+#: admin/views/notice-level.php:27
+#: admin/views/widget.php:74
+msgid "Open Safe Updates"
+msgstr ""
+
+#: admin/views/notice-level.php:34
+#: admin/views/notice-paused.php:39
+#: admin/views/notice-rollback-failed.php:51
+#: admin/views/notice-watch.php:72
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: package slug.
+#: admin/views/notice-paused.php:21
+msgid "WordPress paused %s after a fatal error"
+msgstr ""
+
+#: admin/views/notice-paused.php:30
+msgid "Safe Updates holds a snapshot of this package from before its last update, so you can put it back."
+msgstr ""
+
+#: admin/views/notice-paused.php:32
+msgid "Open its snapshots"
+msgstr ""
+
+#: admin/views/notice-rollback-failed.php:23
+msgid "An update broke this site and was not rolled back"
+msgstr ""
+
+#: admin/views/notice-rollback-failed.php:25
+msgid "Safe Updates could not finish putting an update back"
+msgstr ""
+
+#: admin/views/notice-rollback-failed.php:45
+msgid "See what happened"
+msgstr ""
+
+#: admin/views/notice-rollback-failed.php:45
+msgid "See what was restored"
+msgstr ""
+
+#. translators: 1: package slug, 2: how long ago it was updated, e.g. "2 hours".
+#: admin/views/notice-watch.php:26
+msgid "Since %1$s was updated %2$s ago, this site has hit fatal errors"
+msgstr ""
+
+#. translators: 1: number of fatal errors, 2: file, 3: line.
+#: admin/views/notice-watch.php:37
+msgid "%1$s error in %2$s line %3$d."
+msgid_plural "%1$s errors in %2$s line %3$d."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/notice-watch.php:54
+msgid "Stack trace"
+msgstr ""
+
+#: admin/views/notice-watch.php:62
+msgid "Review it and roll back"
+msgstr ""
+
+#: admin/views/notice-watch.php:63
+msgid "Review it in History"
+msgstr ""
+
+#: admin/views/page.php:16
+msgid "Every plugin and theme update is snapshotted, installed, then probe-tested. If the site stops answering, the update is put back."
+msgstr ""
+
+#: admin/views/page.php:36
+msgid "Part of the Dragon Core plugin family."
+msgstr ""
+
+#: admin/views/page.php:37
+msgid "See all plugins"
+msgstr ""
+
+#: admin/views/probes.php:18
+msgid "After every update the site requests these URLs and checks that each one answers normally. If one of them breaks, the update is put back."
+msgstr ""
+
+#: admin/views/probes.php:31
+msgid "On"
+msgstr ""
+
+#: admin/views/probes.php:33
+msgid "URL"
+msgstr ""
+
+#: admin/views/probes.php:34
+msgid "Last result"
+msgstr ""
+
+#: admin/views/probes.php:39
+msgid "No probe targets resolved on this site yet."
+msgstr ""
+
+#: admin/views/probes.php:55
+msgid "custom"
+msgstr ""
+
+#: admin/views/probes.php:64
+msgid "Not probed yet"
+msgstr ""
+
+#: admin/views/probes.php:69
+#: includes/class-labels.php:93
+msgid "no response"
+msgstr ""
+
+#. translators: 1: scrape marker state, 2: duration in milliseconds.
+#: admin/views/probes.php:76
+msgid "markers: %1$s, %2$s ms"
+msgstr ""
+
+#: admin/views/probes.php:92
+msgid "Custom URLs"
+msgstr ""
+
+#: admin/views/probes.php:94
+msgid "One URL per line. They must be on this site's own scheme, host and port."
+msgstr ""
+
+#: admin/views/probes.php:98
+msgid "Budgets"
+msgstr ""
+
+#: admin/views/probes.php:101
+msgid "Timeout per probe"
+msgstr ""
+
+#: admin/views/probes.php:104
+msgid "seconds, 5 to 60"
+msgstr ""
+
+#: admin/views/probes.php:108
+msgid "Total budget per update"
+msgstr ""
+
+#: admin/views/probes.php:111
+msgid "seconds, 20 to 300"
+msgstr ""
+
+#: admin/views/probes.php:116
+msgid "Save probe settings"
+msgstr ""
+
+#: admin/views/probes.php:119
+#: admin/views/probes.php:123
+msgid "Run probes now"
+msgstr ""
+
+#: admin/views/probes.php:120
+msgid "Probes every enabled target right now. If nothing fails, the result is kept as the baseline an update is judged against."
+msgstr ""
+
+#. translators: %s: how long ago the baseline was captured, e.g. "5 mins".
+#: admin/views/probes.php:130
+msgid "Baseline captured %s ago."
+msgstr ""
+
+#: admin/views/settings.php:23
+#: admin/views/updates.php:20
+msgid "Protection level"
+msgstr ""
+
+#: admin/views/settings.php:27
+#: admin/views/updates.php:25
+msgid "Snapshots, probe tests and automatic rollback are all available on this site."
+msgstr ""
+
+#: admin/views/settings.php:39
+#: admin/views/updates.php:38
+msgid "Check now"
+msgstr ""
+
+#: admin/views/settings.php:47
+msgid "Behaviour"
+msgstr ""
+
+#: admin/views/settings.php:50
+msgid "Automatic rollback"
+msgstr ""
+
+#: admin/views/settings.php:54
+msgid "Put an update back automatically when the probes find the site broken"
+msgstr ""
+
+#: admin/views/settings.php:56
+msgid "With this off, a failing update is still recorded, and still emailed when the setting below is on - it is just left in place for you to decide about."
+msgstr ""
+
+#: admin/views/settings.php:60
+msgid "Email about a broken update"
+msgstr ""
+
+#: admin/views/settings.php:64
+msgid "Send an email when an update is put back, when putting it back fails, or when a broken update was left in place"
+msgstr ""
+
+#: admin/views/settings.php:69
+msgid "Watch window"
+msgstr ""
+
+#: admin/views/settings.php:72
+msgid "hours"
+msgstr ""
+
+#: admin/views/settings.php:73
+msgid "How long after a passing update a fatal error is still attributed to it."
+msgstr ""
+
+#: admin/views/settings.php:78
+#: includes/class-admin.php:220
+msgid "Snapshots"
+msgstr ""
+
+#: admin/views/settings.php:81
+msgid "Keep per package"
+msgstr ""
+
+#: admin/views/settings.php:84
+msgid "snapshots"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Total storage cap"
+msgstr ""
+
+#: admin/views/settings.php:89
+#: admin/views/settings.php:93
+#: admin/views/settings.php:97
+#: admin/views/settings.php:101
+#: admin/views/settings.php:105
+msgctxt "megabytes"
+msgid "MB"
+msgstr ""
+
+#: admin/views/settings.php:92
+msgid "Per-package file cap"
+msgstr ""
+
+#: admin/views/settings.php:96
+msgid "Per-table cap"
+msgstr ""
+
+#: admin/views/settings.php:100
+msgid "All tables cap"
+msgstr ""
+
+#: admin/views/settings.php:104
+msgid "Options cap"
+msgstr ""
+
+#: admin/views/settings.php:109
+msgid "Tables per package"
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "Safe Updates works out which tables belong to a package from its slug. Use these boxes when it misses one, or claims one it should not. Table names only, separated by spaces or commas."
+msgstr ""
+
+#: admin/views/settings.php:115
+msgid "Package slug"
+msgstr ""
+
+#: admin/views/settings.php:116
+msgid "Also snapshot"
+msgstr ""
+
+#: admin/views/settings.php:117
+msgid "Never snapshot"
+msgstr ""
+
+#: admin/views/settings.php:130
+msgid "Extra tables to snapshot"
+msgstr ""
+
+#: admin/views/settings.php:139
+msgid "Tables never to snapshot"
+msgstr ""
+
+#: admin/views/settings.php:146
+msgid "package slug"
+msgstr ""
+
+#: admin/views/settings.php:146
+msgid "New package slug"
+msgstr ""
+
+#: admin/views/settings.php:148
+msgid "Extra tables to snapshot for the new slug"
+msgstr ""
+
+#: admin/views/settings.php:149
+msgid "Tables never to snapshot for the new slug"
+msgstr ""
+
+#: admin/views/settings.php:154
+msgid "Uninstalling"
+msgstr ""
+
+#: admin/views/settings.php:157
+msgid "On uninstall"
+msgstr ""
+
+#: admin/views/settings.php:161
+msgid "Delete every snapshot, history row and setting when this plugin is deleted"
+msgstr ""
+
+#: admin/views/settings.php:163
+msgid "Off by default: deleting the plugin leaves your snapshots and history alone."
+msgstr ""
+
+#: admin/views/settings.php:168
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/settings.php:171
+msgid "Update-safety loader"
+msgstr ""
+
+#: admin/views/settings.php:181
+msgid "Reinstall loader"
+msgstr ""
+
+#: admin/views/settings.php:181
+msgid "Install loader"
+msgstr ""
+
+#: admin/views/settings.php:186
+msgid "Remove loader"
+msgstr ""
+
+#: admin/views/settings.php:190
+msgid "Held versions"
+msgstr ""
+
+#: admin/views/settings.php:192
+msgid "Nothing is being held back. A version is held only after Safe Updates has rolled it back. WordPress still lists a held update; Safe Updates refuses to install it until the hold is cleared here."
+msgstr ""
+
+#: admin/views/settings.php:199
+msgid "Reason"
+msgstr ""
+
+#: admin/views/settings.php:200
+msgid "Since"
+msgstr ""
+
+#: admin/views/settings.php:201
+#: admin/views/snapshots.php:76
+msgid "Actions"
+msgstr ""
+
+#: admin/views/settings.php:220
+msgid "Clear the hold"
+msgstr ""
+
+#: admin/views/settings.php:229
+msgid "Probe secret"
+msgstr ""
+
+#: admin/views/settings.php:230
+msgid "Probe requests carry a signed marker so the site can tell its own test requests apart from real traffic. Rotate it if you think it has leaked."
+msgstr ""
+
+#: admin/views/settings.php:232
+msgid "Rotate secret"
+msgstr ""
+
+#: admin/views/settings.php:236
+msgid "Any probe request already in flight will not be recognised. This is safe to do at any quiet moment."
+msgstr ""
+
+#: admin/views/settings.php:237
+msgid "Rotate it now"
+msgstr ""
+
+#: admin/views/snapshots.php:18
+msgid "Storage"
+msgstr ""
+
+#. translators: 1: bytes used, 2: storage cap.
+#: admin/views/snapshots.php:23
+msgid "%1$s of %2$s used"
+msgstr ""
+
+#. translators: 1: bytes used, 2: storage cap, 3: percentage.
+#: admin/views/snapshots.php:35
+msgid "%1$s of %2$s used (%3$s%%)."
+msgstr ""
+
+#. translators: %s: free disk space.
+#: admin/views/snapshots.php:45
+msgid "%s free on disk."
+msgstr ""
+
+#: admin/views/snapshots.php:54
+msgid "No snapshots yet"
+msgstr ""
+
+#: admin/views/snapshots.php:55
+msgid "A snapshot is taken automatically before each plugin or theme update. Once one runs, its snapshot is listed here with the option to restore, pin or delete it."
+msgstr ""
+
+#: admin/views/snapshots.php:65
+#: includes/class-admin.php:565
+msgid "WordPress.org"
+msgstr ""
+
+#: admin/views/snapshots.php:73
+msgid "Taken"
+msgstr ""
+
+#: admin/views/snapshots.php:74
+msgid "Size"
+msgstr ""
+
+#: admin/views/snapshots.php:75
+msgid "Holds"
+msgstr ""
+
+#: admin/views/snapshots.php:85
+msgid "Pinned"
+msgstr ""
+
+#: admin/views/snapshots.php:92
+#: includes/class-labels.php:46
+#: includes/class-labels.php:361
+msgid "files"
+msgstr ""
+
+#: admin/views/snapshots.php:95
+#: includes/class-labels.php:47
+msgid "tables"
+msgstr ""
+
+#: admin/views/snapshots.php:98
+#: includes/class-labels.php:48
+msgid "options"
+msgstr ""
+
+#: admin/views/snapshots.php:104
+msgid "This snapshot was encrypted with a key this site no longer has, so it cannot be restored. It is removed by retention, or you can delete it."
+msgstr ""
+
+#: admin/views/snapshots.php:112
+msgid "Restore"
+msgstr ""
+
+#: admin/views/snapshots.php:117
+msgid "This replaces the package's files with the ones in this snapshot, then probe-tests the site. The version you are leaving is held back, so Safe Updates will not install it again until you clear the hold."
+msgstr ""
+
+#: admin/views/snapshots.php:119
+msgid "Also restore this package's tables"
+msgstr ""
+
+#: admin/views/snapshots.php:121
+msgid "Restore now"
+msgstr ""
+
+#: admin/views/snapshots.php:132
+msgid "Pin"
+msgstr ""
+
+#: admin/views/snapshots.php:132
+msgid "Unpin"
+msgstr ""
+
+#: admin/views/snapshots.php:137
+msgid "Delete"
+msgstr ""
+
+#: admin/views/snapshots.php:142
+msgid "The snapshot files are deleted. This cannot be undone, and this version can no longer be restored from here."
+msgstr ""
+
+#: admin/views/snapshots.php:143
+msgid "Delete snapshot"
+msgstr ""
+
+#: admin/views/snapshots.php:154
+msgid "Roll back to a WordPress.org version"
+msgstr ""
+
+#: admin/views/snapshots.php:157
+msgid "Load versions"
+msgstr ""
+
+#: admin/views/snapshots.php:158
+msgid "Asks WordPress.org which versions it still serves for this package."
+msgstr ""
+
+#: admin/views/snapshots.php:174
+msgid "Install that version"
+msgstr ""
+
+#: admin/views/snapshots.php:175
+msgid "It runs through the normal updater, so it is snapshotted and probe-tested like any other update."
+msgstr ""
+
+#. translators: %s: how long ago the protection level was measured, e.g. "5 mins".
+#: admin/views/updates.php:44
+msgid "Last checked %s ago."
+msgstr ""
+
+#: admin/views/updates.php:55
+msgid "Nothing to update"
+msgstr ""
+
+#: admin/views/updates.php:56
+msgid "Every plugin and theme on this site is on its latest version. When an update appears, it will be listed here so you can install it with a snapshot and a probe test."
+msgstr ""
+
+#: admin/views/updates.php:69
+msgid "Select every update"
+msgstr ""
+
+#: admin/views/updates.php:73
+msgid "Source"
+msgstr ""
+
+#: admin/views/updates.php:74
+msgid "Changes"
+msgstr ""
+
+#: admin/views/updates.php:100
+#: includes/class-admin.php:659
+msgid "Held by Safe Updates"
+msgstr ""
+
+#: admin/views/updates.php:104
+msgid "Manage held versions"
+msgstr ""
+
+#: admin/views/updates.php:127
+msgid "Preview changes"
+msgstr ""
+
+#: admin/views/updates.php:136
+msgid "Update safely"
+msgstr ""
+
+#: admin/views/updates.php:137
+msgid "Each package is snapshotted, installed, then the site is probe-tested before the next one starts."
+msgstr ""
+
+#: admin/views/updates.php:141
+msgid "\"Tested\" means the probes you have configured answered normally after the update. It is a check of this site, not a review of the code."
+msgstr ""
+
+#: admin/views/updates.php:147
+msgid "Filesystem credentials"
+msgstr ""
+
+#: admin/views/updates.php:148
+msgid "This site does not write files directly, so WordPress needs connection details to install updates. They are kept in this browser tab for the length of this queue and are never stored on the site."
+msgstr ""
+
+#: admin/views/updates.php:150
+msgid "Hostname"
+msgstr ""
+
+#: admin/views/updates.php:154
+msgid "Username"
+msgstr ""
+
+#: admin/views/updates.php:158
+msgid "Password"
+msgstr ""
+
+#: admin/views/updates.php:162
+msgid "Connection type"
+msgstr ""
+
+#: admin/views/updates.php:164
+msgid "FTP"
+msgstr ""
+
+#: admin/views/updates.php:165
+msgid "FTPS (SSL)"
+msgstr ""
+
+#: admin/views/updates.php:166
+msgid "SSH2"
+msgstr ""
+
+#: admin/views/updates.php:170
+msgid "Continue"
+msgstr ""
+
+#: admin/views/updates.php:175
+msgid "Updating safely"
+msgstr ""
+
+#: admin/views/updates.php:179
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/updates.php:180
+msgid "Cancelling stops the queue after the current package finishes."
+msgstr ""
+
+#: admin/views/widget.php:17
+msgid "Protection"
+msgstr ""
+
+#: admin/views/widget.php:22
+msgid "No updates recorded yet. The next plugin or theme update will be snapshotted and probe-tested."
+msgstr ""
+
+#: admin/views/widget.php:37
+msgid "Inside the watch window"
+msgstr ""
+
+#: admin/views/widget.php:41
+#: includes/class-labels.php:91
+#: includes/class-labels.php:396
+msgid "fatal"
+msgstr ""
+
+#. translators: 1: number of fatal errors, 2: file, 3: line.
+#: admin/views/widget.php:46
+msgid "%1$s error in %2$s line %3$d"
+msgid_plural "%1$s errors in %2$s line %3$d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/widget.php:58
+msgid "Snapshot storage"
+msgstr ""
+
+#. translators: 1: bytes used, 2: storage cap.
+#: admin/views/widget.php:67
+msgid "%1$s of %2$s used."
+msgstr ""
+
+#: dragon-safe-updates.php:143
+#: includes/class-admin.php:86
+#: includes/class-dashboard-widget.php:47
+#: includes/class-site-health.php:640
+msgid "Safe Updates"
+msgstr ""
+
+#: includes/admin/class-tab-history.php:534
+#: includes/class-ajax.php:587
+msgid "That update record no longer exists."
+msgstr ""
+
+#: includes/admin/class-tab-history.php:540
+msgid "This update has no retained snapshot to compare against."
+msgstr ""
+
+#: includes/admin/class-tab-history.php:546
+msgid "The snapshot could not be read for comparison."
+msgstr ""
+
+#: includes/admin/class-tab-history.php:650
+#: includes/class-admin.php:173
+msgid "Snapshot"
+msgstr ""
+
+#: includes/admin/class-tab-history.php:651
+msgid "Now"
+msgstr ""
+
+#: includes/admin/class-tab-probes.php:131
+msgid "A custom probe URL was rejected and not saved. Custom URLs must use this site's own scheme, host and port, and must not contain a username or password."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:111
+msgid "Installed. Fatal errors are captured from the very first line of every request, including ones that kill WordPress before this plugin loads."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:112
+msgid "Not installed. Safe Updates still watches for fatal errors, but only from the point WordPress has loaded its plugins."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:113
+msgid "Installed, but stamped for a different plugin directory - reinstall it so it points at this copy."
+msgstr ""
+
+#: includes/admin/class-tab-settings.php:114
+msgid "Not installed, and the mu-plugins directory cannot be written, so installing it here will not work."
+msgstr ""
+
+#: includes/admin/class-tab-updates.php:262
+msgid "Safe Updates rolled this version back before. WordPress still lists it, but Safe Updates refuses to install it - automatically or by hand - until you clear the hold under Settings."
+msgstr ""
+
+#: includes/class-abilities.php:65
+msgid "List pending updates"
+msgstr ""
+
+#: includes/class-abilities.php:66
+msgid "Lists the plugin and theme updates WordPress currently offers, including which versions Dragon Safe Updates is holding back after a rollback."
+msgstr ""
+
+#: includes/class-abilities.php:110
+msgid "View update history"
+msgstr ""
+
+#: includes/class-abilities.php:111
+msgid "Lists past updates Dragon Safe Updates recorded, with their verdicts."
+msgstr ""
+
+#: includes/class-abilities.php:196
+#: includes/class-admin-actions.php:633
+#: includes/class-admin.php:758
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/class-admin-actions.php:101
+msgid "That rollback request did not name a snapshot."
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Install"
+msgstr ""
+
+#: includes/class-admin.php:177
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-admin.php:178
+msgid "Running"
+msgstr ""
+
+#: includes/class-admin.php:179
+msgid "Done"
+msgstr ""
+
+#: includes/class-admin.php:180
+msgid "Starting the queue"
+msgstr ""
+
+#: includes/class-admin.php:181
+msgid "Stopping after the current package"
+msgstr ""
+
+#: includes/class-admin.php:182
+msgid "Queue stopped."
+msgstr ""
+
+#: includes/class-admin.php:183
+msgid "Queue finished."
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "Choose at least one update first."
+msgstr ""
+
+#: includes/class-admin.php:185
+msgid "The request could not be completed. Reload the page and try again."
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "This site needs filesystem credentials to install updates. They are used for this queue only and are never stored."
+msgstr ""
+
+#: includes/class-admin.php:187
+msgid "Reading the new package"
+msgstr ""
+
+#: includes/class-admin.php:190
+msgid "Probing"
+msgstr ""
+
+#: includes/class-admin.php:191
+msgid "Re-testing"
+msgstr ""
+
+#: includes/class-admin.php:192
+msgid "View in History"
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Tested by Safe Updates"
+msgstr ""
+
+#. translators: 1: queue stage name, e.g. "Snapshot", 2: its state, e.g. "Running".
+#: includes/class-admin.php:195
+msgid "%1$s %2$s"
+msgstr ""
+
+#. translators: 1: scrape marker state, 2: duration in milliseconds.
+#: includes/class-admin.php:197
+msgid "%1$s, %2$s ms"
+msgstr ""
+
+#: includes/class-admin.php:218
+msgid "Updates"
+msgstr ""
+
+#: includes/class-admin.php:219
+msgid "History"
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:243
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-admin.php:413
+msgid "Passed"
+msgstr ""
+
+#: includes/class-admin.php:414
+msgid "Passed with flags"
+msgstr ""
+
+#: includes/class-admin.php:415
+msgid "Rolled back"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "Would have rolled back"
+msgstr ""
+
+#: includes/class-admin.php:417
+msgid "Rollback failed"
+msgstr ""
+
+#: includes/class-admin.php:418
+msgid "Failed, not rolled back"
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "Not protected"
+msgstr ""
+
+#: includes/class-admin.php:420
+msgid "Untested"
+msgstr ""
+
+#: includes/class-admin.php:421
+msgid "Held"
+msgstr ""
+
+#: includes/class-admin.php:470
+msgid "Safe update queue"
+msgstr ""
+
+#: includes/class-admin.php:471
+msgid "Plugins screen"
+msgstr ""
+
+#: includes/class-admin.php:472
+msgid "Bulk update"
+msgstr ""
+
+#: includes/class-admin.php:473
+msgid "Automatic update"
+msgstr ""
+
+#: includes/class-admin.php:474
+msgid "WP-CLI"
+msgstr ""
+
+#: includes/class-admin.php:475
+msgid "Rollback"
+msgstr ""
+
+#: includes/class-admin.php:476
+msgid "Other"
+msgstr ""
+
+#: includes/class-admin.php:487
+#: includes/class-labels.php:31
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-admin.php:488
+#: includes/class-labels.php:32
+msgid "Theme"
+msgstr ""
+
+#: includes/class-admin.php:500
+msgid "Full protection"
+msgstr ""
+
+#: includes/class-admin.php:501
+msgid "Files only"
+msgstr ""
+
+#: includes/class-admin.php:502
+msgid "Monitoring only"
+msgstr ""
+
+#: includes/class-admin.php:503
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/class-admin.php:571
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-admin.php:620
+msgid "WordPress"
+msgstr ""
+
+#. translators: %d: WordPress user id.
+#: includes/class-admin.php:631
+msgid "User %d"
+msgstr ""
+
+#. translators: 1: held version, 2: reason the version was held.
+#: includes/class-admin.php:688
+msgid "Version %1$s is held back (%2$s)."
+msgstr ""
+
+#: includes/class-admin.php:729
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:730
+msgid "Probe settings saved."
+msgstr ""
+
+#: includes/class-admin.php:731
+msgid "One of the custom probe URLs was rejected and not saved. Custom URLs must use this site's own host."
+msgstr ""
+
+#: includes/class-admin.php:732
+msgid "Protection level re-checked."
+msgstr ""
+
+#: includes/class-admin.php:733
+msgid "Rolled back. The site was probed again afterwards - see the new History row for the result."
+msgstr ""
+
+#: includes/class-admin.php:734
+msgid "Rolled back, and the files are back - but part of the restore did not complete. See the newest History row for which steps failed."
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "The files were restored, but the site still failed its check afterwards. See the newest History row for what is still wrong."
+msgstr ""
+
+#: includes/class-admin.php:736
+msgid "The rollback did not finish: the package's files could not be put back. See the newest History row for what was restored and what was not."
+msgstr ""
+
+#: includes/class-admin.php:737
+msgid "That rollback request was not valid."
+msgstr ""
+
+#: includes/class-admin.php:738
+msgid "That snapshot no longer exists."
+msgstr ""
+
+#: includes/class-admin.php:739
+msgid "The chosen version was installed and tested like any other update. See History for the verdict."
+msgstr ""
+
+#: includes/class-admin.php:740
+msgid "That version could not be installed."
+msgstr ""
+
+#: includes/class-admin.php:741
+msgid "WordPress.org does not list that version for this package."
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "Snapshot pinned. It is kept until you unpin it."
+msgstr ""
+
+#: includes/class-admin.php:743
+msgid "Snapshot unpinned."
+msgstr ""
+
+#: includes/class-admin.php:744
+msgid "Snapshot deleted."
+msgstr ""
+
+#: includes/class-admin.php:745
+msgid "That version is no longer held: Safe Updates will install it like any other update."
+msgstr ""
+
+#: includes/class-admin.php:746
+msgid "Nothing was held back for that package, so nothing changed."
+msgstr ""
+
+#: includes/class-admin.php:747
+msgid "The update-safety loader is installed."
+msgstr ""
+
+#: includes/class-admin.php:748
+msgid "The update-safety loader is removed."
+msgstr ""
+
+#: includes/class-admin.php:749
+msgid "The update-safety loader could not be written. Check that the must-use plugins folder is writable."
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "The probe secret was rotated."
+msgstr ""
+
+#: includes/class-admin.php:751
+msgid "Notice dismissed."
+msgstr ""
+
+#: includes/class-admin.php:752
+msgid "This site writes files over FTP or SSH, so restoring a snapshot by hand is not available here. Automatic rollback during an update still works."
+msgstr ""
+
+#: includes/class-admin.php:753
+msgid "An update queue or another rollback is already running. Wait for it to finish and try again."
+msgstr ""
+
+#: includes/class-admin.php:754
+msgid "That version is held back because this site was rolled back from it. Clear the hold under Settings first if you want to install it again."
+msgstr ""
+
+#: includes/class-admin.php:755
+msgid "That plugin is a single file with no folder of its own, so there is nothing to snapshot or restore."
+msgstr ""
+
+#: includes/class-admin.php:756
+msgid "That change could not be saved, so nothing was changed. Check that the database is writable and try again."
+msgstr ""
+
+#: includes/class-admin.php:757
+msgid "Those settings could not be saved. Check that the database is writable and try again."
+msgstr ""
+
+#: includes/class-ajax.php:101
+msgid "Invalid request method."
+msgstr ""
+
+#: includes/class-ajax.php:109
+#: includes/class-review-prompt.php:147
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-ajax.php:236
+msgid "No packages were given."
+msgstr ""
+
+#: includes/class-ajax.php:260
+#: includes/class-ajax.php:360
+#: includes/class-ajax.php:382
+msgid "No job was given."
+msgstr ""
+
+#: includes/class-ajax.php:367
+msgid "Cancelling after the current package finishes."
+msgstr ""
+
+#: includes/class-ajax.php:412
+#: includes/class-ajax.php:445
+msgid "Invalid package."
+msgstr ""
+
+#: includes/class-ajax.php:451
+msgid "No update is available for that package."
+msgstr ""
+
+#: includes/class-ajax.php:470
+msgid "That package has no downloadable file."
+msgstr ""
+
+#: includes/class-ajax.php:608
+msgid "The site was probed, but the result could not be saved to this update record."
+msgstr ""
+
+#: includes/class-ajax.php:632
+msgid "No notice was given."
+msgstr ""
+
+#: includes/class-ajax.php:643
+msgid "Dismissed."
+msgstr ""
+
+#: includes/class-bridges.php:94
+msgid "Safe update passed"
+msgstr ""
+
+#: includes/class-bridges.php:95
+msgid "Safe update passed with flags"
+msgstr ""
+
+#: includes/class-bridges.php:96
+msgid "Update automatically rolled back"
+msgstr ""
+
+#: includes/class-bridges.php:97
+msgid "Update broke the site and was not rolled back"
+msgstr ""
+
+#: includes/class-bridges.php:98
+msgid "Rollback failed to recover the site"
+msgstr ""
+
+#: includes/class-bridges.php:99
+msgid "Manual rollback performed"
+msgstr ""
+
+#: includes/class-bridges.php:100
+msgid "Update held back"
+msgstr ""
+
+#: includes/class-bridges.php:101
+msgid "Snapshot pruned by retention"
+msgstr ""
+
+#. translators: 1: event name, e.g. "Update rolled back", 2: plugin or theme slug, 3: old version, 4: new version.
+#: includes/class-bridges.php:292
+msgid "%1$s: %2$s %3$s -> %4$s"
+msgstr ""
+
+#. translators: 1: event name, e.g. "Update rolled back", 2: plugin or theme slug.
+#: includes/class-bridges.php:300
+msgctxt "activity log event and package"
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: package slug.
+#: includes/class-emails.php:66
+msgid "[%1$s] Safe Updates rolled back %2$s"
+msgstr ""
+
+#. translators: %s: package slug.
+#: includes/class-emails.php:75
+msgid "The update to %s was rolled back because the site stopped working."
+msgstr ""
+
+#. translators: 1: site name, 2: package slug.
+#: includes/class-emails.php:95
+msgid "[%1$s] Safe Updates: %2$s could not be rolled back"
+msgstr ""
+
+#. translators: %s: package slug.
+#: includes/class-emails.php:104
+msgid "The update to %s broke the site and the rollback did not fix it. The site is still failing and needs attention."
+msgstr ""
+
+#. translators: 1: site name, 2: package slug.
+#: includes/class-emails.php:130
+msgid "[%1$s] Safe Updates: %2$s broke the site and was NOT rolled back"
+msgstr ""
+
+#. translators: %s: package slug.
+#: includes/class-emails.php:139
+msgid "The update to %s broke the site and was NOT rolled back, because automatic rollback is switched off or there was no snapshot to roll back from. The site is still failing and needs attention. If a snapshot was taken, History offers a one-click rollback."
+msgstr ""
+
+#. translators: 1: package slug, 2: version before the update, 3: version after it, 4: what Safe Updates found, e.g. "tested OK".
+#: includes/class-emails.php:189
+msgid "- %1$s %2$s -> %3$s: %4$s"
+msgstr ""
+
+#: includes/class-emails.php:220
+msgid "Safe Updates checked these after they installed:"
+msgstr ""
+
+#: includes/class-emails.php:284
+msgid "tested OK"
+msgstr ""
+
+#: includes/class-emails.php:285
+msgid "tested OK, with flags to review"
+msgstr ""
+
+#: includes/class-emails.php:286
+#: includes/class-labels.php:330
+msgid "rolled back"
+msgstr ""
+
+#: includes/class-emails.php:287
+msgid "rolled back, and the site is still failing"
+msgstr ""
+
+#: includes/class-emails.php:288
+msgid "broke the site and was NOT rolled back"
+msgstr ""
+
+#: includes/class-emails.php:289
+msgid "not protected (single-file plugin)"
+msgstr ""
+
+#: includes/class-emails.php:290
+msgid "untested"
+msgstr ""
+
+#: includes/class-emails.php:291
+msgid "held, so it was not installed"
+msgstr ""
+
+#. translators: 1: the new version the rollback moved away from, 2: the old version it went back to.
+#: includes/class-emails.php:311
+msgid "Rolled back from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: the new version, 2: the old version the rollback tried to go back to.
+#: includes/class-emails.php:320
+msgid "Tried to roll back from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: the version before the update, 2: the version the update installed.
+#: includes/class-emails.php:328
+msgid "Updated from %1$s to %2$s"
+msgstr ""
+
+#. translators: 1: package slug, 2: package type, e.g. "Plugin".
+#: includes/class-emails.php:352
+msgid "Package: %1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: where the update was started from, e.g. "Automatic update".
+#: includes/class-emails.php:359
+msgid "Started from: %s"
+msgstr ""
+
+#: includes/class-emails.php:360
+#: includes/class-queue-handler.php:399
+msgid "unknown"
+msgstr ""
+
+#. translators: 1: package slug, 2: how the failure was traced to it.
+#: includes/class-emails.php:369
+msgid "Blamed on: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-emails.php:386
+msgid "What was restored:"
+msgstr ""
+
+#: includes/class-emails.php:395
+msgid "Full detail, including every probe result:"
+msgstr ""
+
+#. translators: 1: restore step, e.g. "files", 2: what happened.
+#: includes/class-emails.php:421
+msgid "- [failed] %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: restore step, e.g. "files", 2: what happened.
+#: includes/class-emails.php:427
+msgid "- [ok] %1$s: %2$s"
+msgstr ""
+
+#: includes/class-installer.php:409
+msgid "Dragon Safe Updates does not support multisite in this version, so it is not running and is not protecting updates on this network. Please deactivate it."
+msgstr ""
+
+#: includes/class-job-store.php:280
+msgid "The job state could not be saved, so the job was stopped."
+msgstr ""
+
+#: includes/class-job-store.php:497
+msgid "Stopped responding and was marked failed."
+msgstr ""
+
+#: includes/class-labels.php:49
+msgid "caches"
+msgstr ""
+
+#: includes/class-labels.php:50
+msgid "file check"
+msgstr ""
+
+#: includes/class-labels.php:51
+msgid "re-test"
+msgstr ""
+
+#: includes/class-labels.php:52
+msgid "install"
+msgstr ""
+
+#: includes/class-labels.php:77
+msgid "The update could not be installed."
+msgstr ""
+
+#: includes/class-labels.php:92
+msgid "server error"
+msgstr ""
+
+#: includes/class-labels.php:94
+msgid "login form missing"
+msgstr ""
+
+#: includes/class-labels.php:95
+msgid "admin screen not OK"
+msgstr ""
+
+#: includes/class-labels.php:96
+msgid "home page not OK"
+msgstr ""
+
+#: includes/class-labels.php:110
+msgid "redirected"
+msgstr ""
+
+#: includes/class-labels.php:111
+msgid "status changed"
+msgstr ""
+
+#: includes/class-labels.php:112
+msgid "page size changed"
+msgstr ""
+
+#: includes/class-labels.php:113
+msgid "slower"
+msgstr ""
+
+#: includes/class-labels.php:114
+msgid "inconclusive"
+msgstr ""
+
+#: includes/class-labels.php:115
+msgid "expected content missing"
+msgstr ""
+
+#: includes/class-labels.php:116
+msgid "skipped"
+msgstr ""
+
+#: includes/class-labels.php:117
+msgid "not active during the test"
+msgstr ""
+
+#: includes/class-labels.php:118
+msgid "options changed"
+msgstr ""
+
+#: includes/class-labels.php:119
+msgid "tables changed"
+msgstr ""
+
+#: includes/class-labels.php:120
+msgid "medium change risk"
+msgstr ""
+
+#: includes/class-labels.php:121
+msgid "high change risk"
+msgstr ""
+
+#: includes/class-labels.php:122
+msgid "failing, with no trusted baseline to say whether this update caused it"
+msgstr ""
+
+#: includes/class-labels.php:162
+msgid "Safe Updates could not take its own snapshot, so only WordPress's temporary backup was available"
+msgstr ""
+
+#: includes/class-labels.php:163
+msgid "no file backup was kept: the package folder was not found"
+msgstr ""
+
+#: includes/class-labels.php:164
+msgid "no file backup was kept: disk space was low"
+msgstr ""
+
+#: includes/class-labels.php:165
+msgid "no file backup was kept: the package is over the package size cap"
+msgstr ""
+
+#: includes/class-labels.php:166
+msgid "no file backup was kept: zipping the package ran out of time"
+msgstr ""
+
+#: includes/class-labels.php:167
+msgid "no file backup was kept: a file in the package could not be read"
+msgstr ""
+
+#: includes/class-labels.php:168
+msgid "no file backup was kept: a folder or link in the package could not be read"
+msgstr ""
+
+#: includes/class-labels.php:169
+msgid "no file backup was kept: this server has no way to write a ZIP file"
+msgstr ""
+
+#: includes/class-labels.php:170
+msgid "no file backup was kept: the archive could not be written"
+msgstr ""
+
+#: includes/class-labels.php:171
+msgid "the database tables could not be backed up"
+msgstr ""
+
+#: includes/class-labels.php:172
+msgid "one or more database tables were not backed up"
+msgstr ""
+
+#: includes/class-labels.php:173
+msgid "the options could not be backed up"
+msgstr ""
+
+#: includes/class-labels.php:174
+msgid "the options were not backed up: they are over the options size cap"
+msgstr ""
+
+#: includes/class-labels.php:175
+msgid "no snapshot was taken: this server has no PHP sodium extension to encrypt it with"
+msgstr ""
+
+#: includes/class-labels.php:176
+msgid "no snapshot was taken: the encryption key could not be read from the database"
+msgstr ""
+
+#: includes/class-labels.php:177
+msgid "no snapshot was taken: there is no private temporary folder outside the WordPress directories (set WP_TEMP_DIR)"
+msgstr ""
+
+#: includes/class-labels.php:178
+msgid "there was no baseline to compare with; confidence reduced"
+msgstr ""
+
+#: includes/class-labels.php:179
+msgid "maintenance mode"
+msgstr ""
+
+#: includes/class-labels.php:180
+msgid "OPcache does not check files for changes (opcache.validate_timestamps is off), so the test may have run the old code"
+msgstr ""
+
+#: includes/class-labels.php:181
+msgid "OPcache checks files for changes too rarely (opcache.revalidate_freq is high), so the test may have run the old code"
+msgstr ""
+
+#: includes/class-labels.php:195
+msgid "it is over the size cap for one table"
+msgstr ""
+
+#: includes/class-labels.php:196
+msgid "the package's tables together are over the size cap"
+msgstr ""
+
+#: includes/class-labels.php:197
+msgid "the backup ran out of time"
+msgstr ""
+
+#: includes/class-labels.php:198
+msgid "it has no single-column primary key and too many rows to page through"
+msgstr ""
+
+#: includes/class-labels.php:199
+msgid "it is not a table that can be rebuilt (a view, for example)"
+msgstr ""
+
+#: includes/class-labels.php:200
+msgid "the reason was not recorded"
+msgstr ""
+
+#: includes/class-labels.php:214
+msgid "OPcache is off"
+msgstr ""
+
+#: includes/class-labels.php:215
+msgid "opcache.validate_timestamps is off, so changed files are not noticed"
+msgstr ""
+
+#: includes/class-labels.php:216
+msgid "opcache.revalidate_freq is too high to wait out"
+msgstr ""
+
+#: includes/class-labels.php:233
+msgctxt "probe target name in a sentence"
+msgid "home"
+msgstr ""
+
+#: includes/class-labels.php:234
+msgctxt "probe target name in a sentence"
+msgid "admin"
+msgstr ""
+
+#: includes/class-labels.php:235
+msgctxt "probe target name in a sentence"
+msgid "login"
+msgstr ""
+
+#: includes/class-labels.php:236
+msgctxt "probe target name in a sentence"
+msgid "checkout"
+msgstr ""
+
+#: includes/class-labels.php:237
+msgctxt "probe target name in a sentence"
+msgid "cart"
+msgstr ""
+
+#: includes/class-labels.php:238
+msgctxt "probe target name in a sentence"
+msgid "shop"
+msgstr ""
+
+#: includes/class-labels.php:239
+msgctxt "probe target name in a sentence"
+msgid "latest post"
+msgstr ""
+
+#: includes/class-labels.php:240
+msgctxt "probe target name in a sentence"
+msgid "latest page"
+msgstr ""
+
+#: includes/class-labels.php:241
+msgctxt "probe target name in a sentence"
+msgid "REST API"
+msgstr ""
+
+#: includes/class-labels.php:242
+msgctxt "probe target name in a sentence"
+msgid "options"
+msgstr ""
+
+#: includes/class-labels.php:243
+msgctxt "probe target name in a sentence"
+msgid "tables"
+msgstr ""
+
+#: includes/class-labels.php:244
+msgctxt "probe target name in a sentence"
+msgid "risk"
+msgstr ""
+
+#: includes/class-labels.php:282
+msgid "Home page"
+msgstr ""
+
+#: includes/class-labels.php:283
+msgid "Admin dashboard (signed in)"
+msgstr ""
+
+#: includes/class-labels.php:284
+msgid "Login screen"
+msgstr ""
+
+#: includes/class-labels.php:285
+msgid "WooCommerce checkout"
+msgstr ""
+
+#: includes/class-labels.php:286
+msgid "WooCommerce cart"
+msgstr ""
+
+#: includes/class-labels.php:287
+msgid "WooCommerce shop"
+msgstr ""
+
+#: includes/class-labels.php:288
+msgid "Latest post"
+msgstr ""
+
+#: includes/class-labels.php:289
+msgid "Latest page"
+msgstr ""
+
+#: includes/class-labels.php:290
+msgid "REST API root"
+msgstr ""
+
+#. translators: 1: probe target name, e.g. "home", 2: what was found, e.g. "server error".
+#: includes/class-labels.php:314
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-labels.php:344
+msgid "the fatal was in its own files"
+msgstr ""
+
+#: includes/class-labels.php:345
+msgid "other code still needed something this update removed"
+msgstr ""
+
+#: includes/class-labels.php:346
+msgid "the fatal was in its files, but the cause is not certain"
+msgstr ""
+
+#: includes/class-labels.php:360
+msgid "PHP in an unexpected place"
+msgstr ""
+
+#: includes/class-labels.php:362
+msgid "header changed"
+msgstr ""
+
+#: includes/class-labels.php:363
+msgid "new remote host"
+msgstr ""
+
+#: includes/class-labels.php:364
+msgid "dynamic code"
+msgstr ""
+
+#: includes/class-labels.php:365
+msgid "shell command"
+msgstr ""
+
+#: includes/class-labels.php:366
+msgid "user or role change"
+msgstr ""
+
+#: includes/class-labels.php:367
+msgid "file write"
+msgstr ""
+
+#: includes/class-labels.php:368
+msgid "obfuscation"
+msgstr ""
+
+#: includes/class-labels.php:369
+msgid "size growth"
+msgstr ""
+
+#: includes/class-labels.php:370
+msgid "scan incomplete"
+msgstr ""
+
+#: includes/class-labels.php:395
+msgid "ok"
+msgstr ""
+
+#: includes/class-labels.php:397
+msgid "missing"
+msgstr ""
+
+#: includes/class-labels.php:423
+msgid "not a URL on this site, so it was not probed"
+msgstr ""
+
+#: includes/class-labels.php:446
+msgid "installed"
+msgstr ""
+
+#: includes/class-labels.php:447
+msgid "not installed"
+msgstr ""
+
+#: includes/class-labels.php:448
+msgid "out of date"
+msgstr ""
+
+#: includes/class-labels.php:449
+msgid "cannot be written"
+msgstr ""
+
+#: includes/class-labels.php:461
+msgid "Heuristic signals, not a malware verdict."
+msgstr ""
+
+#: includes/class-manual-rollback.php:78
+msgid "This snapshot was encrypted with a key this site no longer has, so it cannot be restored. Nothing was changed."
+msgstr ""
+
+#: includes/class-manual-rollback.php:181
+msgid "The restored files were verified on disk; this server may keep running the old code until OPcache revalidates or PHP restarts."
+msgstr ""
+
+#: includes/class-manual-rollback.php:182
+msgid "The site was probed again and answered normally."
+msgstr ""
+
+#. translators: 1: package slug, 2: version restored.
+#: includes/class-manual-rollback.php:245
+msgid "Rolled back %1$s to %2$s by hand."
+msgstr ""
+
+#: includes/class-manual-rollback.php:537
+msgid "A single-file plugin cannot be rolled back, because it has no directory of its own to restore."
+msgstr ""
+
+#. translators: 1: package slug, 2: held version.
+#: includes/class-manual-rollback.php:548
+#: includes/class-versions.php:343
+msgid "Safe Updates did not install %1$s %2$s: this site was rolled back from that version. Clear the hold on the Safe Updates screen to install it anyway."
+msgstr ""
+
+#. translators: 1: package slug, 2: version asked for, 3: version found on disk.
+#: includes/class-manual-rollback.php:675
+msgid "%1$s was not rolled back: version %2$s was requested, but %3$s is still installed."
+msgstr ""
+
+#: includes/class-manual-rollback.php:678
+msgid "nothing"
+msgstr ""
+
+#. translators: %s: number of option rows restored.
+#: includes/class-manual-rollback.php:904
+msgid "%s option restored"
+msgid_plural "%s options restored"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of option rows restored, 2: number requested.
+#: includes/class-manual-rollback.php:909
+msgid "%1$s of %2$s options restored; the rest are unchanged"
+msgstr ""
+
+#: includes/class-manual-rollback.php:999
+msgid "An update or another rollback is running on this site, so nothing was restored. Try again once it has finished."
+msgstr ""
+
+#. translators: %s: local time the current run's lock expires, e.g. "14:32".
+#: includes/class-manual-rollback.php:1010
+msgid "An update or another rollback is running on this site, so nothing was restored. Try again once it has finished, or after %s at the latest."
+msgstr ""
+
+#: includes/class-manual-rollback.php:1028
+msgid "This site's filesystem method does not support a manual rollback."
+msgstr ""
+
+#: includes/class-mu-manager.php:70
+msgid "Could not access the filesystem to install the update-safety loader."
+msgstr ""
+
+#: includes/class-mu-manager.php:79
+msgid "Could not create the mu-plugins directory."
+msgstr ""
+
+#: includes/class-mu-manager.php:85
+msgid "Could not write the update-safety loader."
+msgstr ""
+
+#: includes/class-options-snapshot.php:146
+msgid "The options snapshot needs the PHP sodium and zlib extensions."
+msgstr ""
+
+#: includes/class-options-snapshot.php:152
+msgid "The options snapshot could not be compressed."
+msgstr ""
+
+#: includes/class-options-snapshot.php:228
+msgid "The options snapshot file could not be opened."
+msgstr ""
+
+#: includes/class-options-snapshot.php:234
+msgid "The options snapshot cannot be decrypted on this site."
+msgstr ""
+
+#: includes/class-options-snapshot.php:243
+msgid "The options snapshot file could not be read."
+msgstr ""
+
+#: includes/class-options-snapshot.php:249
+msgid "The options snapshot file is not valid."
+msgstr ""
+
+#. translators: %s: option name.
+#: includes/class-options-snapshot.php:636
+msgid "The option \"%s\" could not be encoded, so no options snapshot was taken."
+msgstr ""
+
+#: includes/class-options-snapshot.php:664
+msgid "The options snapshot could not be compressed in full, so it was not written."
+msgstr ""
+
+#: includes/class-preflight.php:253
+msgid "The site could not reach itself over a loopback request."
+msgstr ""
+
+#: includes/class-preflight.php:257
+msgid "Scrape markers did not come back from the loopback request - a page cache or CDN may be sitting in front of it."
+msgstr ""
+
+#: includes/class-preflight.php:263
+msgid "The filesystem method is not \"direct\" - the update queue and manual rollback will ask for credentials."
+msgstr ""
+
+#. translators: %s: mu-loader status, e.g. "not installed" or "out of date".
+#: includes/class-preflight.php:271
+msgid "The mu-loader is %s."
+msgstr ""
+
+#: includes/class-preflight.php:277
+msgid "Snapshot storage is not writable."
+msgstr ""
+
+#. translators: %s: disk space threshold, e.g. "256 MB".
+#: includes/class-preflight.php:289
+msgid "Free disk space is under %s."
+msgstr ""
+
+#: includes/class-preflight.php:295
+msgid "The PHP zip extension (ZipArchive) is not available, so no file snapshot can be taken."
+msgstr ""
+
+#. translators: %s: why OPcache invalidation confidence is reduced.
+#: includes/class-preflight.php:303
+msgid "OPcache invalidation confidence is reduced: %s."
+msgstr ""
+
+#: includes/class-preflight.php:309
+msgid "File modifications are disallowed on this site (DISALLOW_FILE_MODS)."
+msgstr ""
+
+#: includes/class-probe-targets.php:116
+msgid "That URL could not be parsed."
+msgstr ""
+
+#: includes/class-probe-targets.php:122
+msgid "Only http and https URLs are allowed."
+msgstr ""
+
+#: includes/class-probe-targets.php:126
+msgid "The URL must not contain a username or password."
+msgstr ""
+
+#: includes/class-probe-targets.php:132
+msgid "This site's home URL could not be parsed."
+msgstr ""
+
+#: includes/class-probe-targets.php:136
+msgid "Custom probe URLs must use this site's own host."
+msgstr ""
+
+#: includes/class-probe-targets.php:144
+msgid "Custom probe URLs must use this site's own port."
+msgstr ""
+
+#: includes/class-queue-handler.php:148
+msgid "A safe update queue is already running."
+msgstr ""
+
+#: includes/class-queue-handler.php:159
+msgid "None of the requested packages have an update available."
+msgstr ""
+
+#: includes/class-queue-handler.php:206
+msgid "The update queue could not be created."
+msgstr ""
+
+#: includes/class-queue-handler.php:230
+msgid "This update queue is already being advanced."
+msgstr ""
+
+#: includes/class-queue-handler.php:254
+msgid "That update queue no longer exists."
+msgstr ""
+
+#: includes/class-queue-handler.php:287
+msgid "Stopped: another update queue took over while this one was running."
+msgstr ""
+
+#: includes/class-queue-handler.php:293
+msgid "This queue lost its place to another update run, so nothing further was installed."
+msgstr ""
+
+#: includes/class-queue-handler.php:302
+msgid "The filesystem could not be accessed with the credentials given."
+msgstr ""
+
+#. translators: %s: theme slug.
+#: includes/class-queue-handler.php:353
+msgid "Another worker took this queue over before the theme %s was installed, so this tick stopped."
+msgstr ""
+
+#. translators: %s: plugin slug.
+#: includes/class-queue-handler.php:358
+msgid "Another worker took this queue over before the plugin %s was installed, so this tick stopped."
+msgstr ""
+
+#. translators: 1: theme slug, 2: the update's verdict, e.g. "Rolled back".
+#: includes/class-queue-handler.php:395
+msgid "Theme %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: plugin slug, 2: the update's verdict, e.g. "Rolled back".
+#: includes/class-queue-handler.php:397
+msgid "Plugin %1$s: %2$s"
+msgstr ""
+
+#: includes/class-queue-handler.php:535
+msgid "This queue could not record that it had finished, so it stopped."
+msgstr ""
+
+#. translators: %s: theme slug.
+#: includes/class-queue-handler.php:539
+msgid "The result for the theme %s could not be saved, so this queue stopped."
+msgstr ""
+
+#. translators: %s: plugin slug.
+#: includes/class-queue-handler.php:545
+msgid "The result for the plugin %s could not be saved, so this queue stopped."
+msgstr ""
+
+#: includes/class-redactor.php:122
+msgid "[redaction failed]"
+msgstr ""
+
+#: includes/class-redactor.php:233
+msgid "[snapshot store]"
+msgstr ""
+
+#: includes/class-review-prompt.php:130
+msgid "Is Dragon Safe Updates earning its keep?"
+msgstr ""
+
+#: includes/class-review-prompt.php:131
+msgid "A short review on WordPress.org helps other people find it. It takes about a minute, and we read every one."
+msgstr ""
+
+#: includes/class-review-prompt.php:134
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-review-prompt.php:135
+msgid "Maybe later"
+msgstr ""
+
+#: includes/class-review-prompt.php:136
+msgid "No thanks"
+msgstr ""
+
+#. translators: 1: plugin or theme header name, e.g. "Requires PHP", 2: old value, 3: new value.
+#: includes/class-risk-rules.php:99
+msgid "%1$s: %2$s -> %3$s"
+msgstr ""
+
+#: includes/class-risk-rules.php:101
+#: includes/class-risk-rules.php:102
+msgid "(none)"
+msgstr ""
+
+#: includes/class-risk-rules.php:118
+msgid "Author"
+msgstr ""
+
+#: includes/class-risk-rules.php:119
+msgid "Author URI"
+msgstr ""
+
+#: includes/class-risk-rules.php:120
+msgid "Plugin URI"
+msgstr ""
+
+#: includes/class-risk-rules.php:121
+msgid "Update URI"
+msgstr ""
+
+#: includes/class-risk-rules.php:122
+msgid "Requires at least"
+msgstr ""
+
+#: includes/class-risk-rules.php:123
+msgid "Requires PHP"
+msgstr ""
+
+#: includes/class-risk-rules.php:124
+msgid "Requires Plugins"
+msgstr ""
+
+#. translators: 1: package size before the update, 2: size after, e.g. "1.2 MB".
+#: includes/class-risk-rules.php:271
+msgid "%1$s -> %2$s"
+msgstr ""
+
+#: includes/class-risk-rules.php:335
+msgid "The change-risk scan could not read this file, so new remote hosts were not checked for."
+msgstr ""
+
+#. translators: 1: e.g. "2 added", 2: e.g. "1 changed", 3: e.g. "0 removed".
+#: includes/class-risk-scanner.php:140
+msgid "%1$s, %2$s, %3$s"
+msgstr ""
+
+#. translators: %s: number of files added.
+#: includes/class-risk-scanner.php:143
+msgid "%s added"
+msgid_plural "%s added"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files changed.
+#: includes/class-risk-scanner.php:148
+msgid "%s changed"
+msgid_plural "%s changed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files removed.
+#: includes/class-risk-scanner.php:153
+msgid "%s removed"
+msgid_plural "%s removed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-risk-scanner.php:228
+msgid "The package could not be read, so its changes could not be checked."
+msgstr ""
+
+#: includes/class-risk-scanner.php:271
+msgid "The change-risk preview cannot be shown: this server's PHP has no ZIP support to read the package with."
+msgstr ""
+
+#: includes/class-rollback.php:346
+msgid "no hard failure"
+msgstr ""
+
+#: includes/class-rollback.php:372
+msgid "files match the snapshot byte for byte"
+msgstr ""
+
+#: includes/class-rollback.php:387
+msgid "no snapshot manifest to verify against"
+msgstr ""
+
+#: includes/class-rollback.php:387
+msgid "files do not match the snapshot"
+msgstr ""
+
+#: includes/class-rollback.php:546
+msgid "restored from the upgrade temp backup"
+msgstr ""
+
+#: includes/class-rollback.php:576
+msgid "no temp backup and no snapshot to restore from"
+msgstr ""
+
+#: includes/class-rollback.php:590
+msgid "restored from the snapshot zip"
+msgstr ""
+
+#: includes/class-rollback.php:703
+#: includes/class-snapshot.php:850
+msgid "The snapshot's options backup failed its integrity check and was not restored."
+msgstr ""
+
+#. translators: %s: number of options.
+#: includes/class-rollback.php:777
+msgid "WordPress core files could not be read, so no option was restored automatically; %s is left for a manual restore"
+msgid_plural "WordPress core files could not be read, so no option was restored automatically; %s are left for a manual restore"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of option changes applied, 2: number attempted, 3: e.g. "2 restored, 1 deleted".
+#: includes/class-rollback.php:821
+msgid "%1$s of %2$s applied (%3$s); the rest are unchanged"
+msgstr ""
+
+#. translators: 1: e.g. "2 restored", 2: e.g. "1 deleted".
+#: includes/class-rollback.php:839
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: %s: number of option rows restored.
+#: includes/class-rollback.php:842
+msgid "%s restored"
+msgid_plural "%s restored"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of option rows deleted.
+#: includes/class-rollback.php:847
+msgid "%s deleted"
+msgid_plural "%s deleted"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of OPcache entries.
+#: includes/class-rollback.php:889
+msgid "%s opcode entry invalidated"
+msgid_plural "%s opcode entries invalidated"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-sealed-file.php:93
+#: includes/class-sealed-file.php:108
+msgid "The snapshot file could not be read for encryption."
+msgstr ""
+
+#: includes/class-sealed-file.php:161
+msgid "A working copy of the snapshot could not be written."
+msgstr ""
+
+#: includes/class-sealed-file.php:172
+msgid "A working copy of the snapshot could not be written in full. The disk may be full."
+msgstr ""
+
+#: includes/class-sealed-file.php:204
+msgid "The snapshot file is larger than expected and was not read."
+msgstr ""
+
+#: includes/class-sealed-file.php:247
+msgid "Snapshot files cannot be encrypted on this server."
+msgstr ""
+
+#: includes/class-sealed-file.php:254
+msgid "The encrypted snapshot file could not be created."
+msgstr ""
+
+#: includes/class-sealed-file.php:293
+#: includes/class-sealed-file.php:415
+msgid "The encrypted snapshot file could not be written in full. The disk may be full."
+msgstr ""
+
+#: includes/class-sealed-file.php:299
+msgid "The encrypted snapshot file could not be moved into place."
+msgstr ""
+
+#: includes/class-sealed-file.php:312
+msgid "The snapshot file failed its authenticity check and was not read."
+msgstr ""
+
+#: includes/class-sealed-file.php:315
+msgid "Snapshot files cannot be decrypted on this server."
+msgstr ""
+
+#: includes/class-sealed-file.php:325
+msgid "This snapshot was encrypted with a key this site no longer has, so it cannot be read."
+msgstr ""
+
+#: includes/class-site-health.php:129
+msgid "Safe Updates protection level"
+msgstr ""
+
+#: includes/class-site-health.php:134
+msgid "Safe Updates snapshot storage"
+msgstr ""
+
+#: includes/class-site-health.php:139
+msgid "Safe Updates unresolved rollbacks"
+msgstr ""
+
+#: includes/class-site-health.php:144
+msgid "Safe Updates paused packages"
+msgstr ""
+
+#: includes/class-site-health.php:149
+msgid "Safe Updates mu-loader"
+msgstr ""
+
+#: includes/class-site-health.php:154
+msgid "Safe Updates tables and schedule"
+msgstr ""
+
+#: includes/class-site-health.php:159
+msgid "Safe Updates snapshot encryption"
+msgstr ""
+
+#: includes/class-site-health.php:164
+msgid "Safe Updates WordPress core scan"
+msgstr ""
+
+#: includes/class-site-health.php:185
+msgid "Safe Updates protection level: Full"
+msgstr ""
+
+#: includes/class-site-health.php:186
+msgid "Loopback probing, snapshots and auto-rollback are all available on this site."
+msgstr ""
+
+#: includes/class-site-health.php:194
+msgid "Safe Updates protection level: Not checked yet"
+msgstr ""
+
+#: includes/class-site-health.php:196
+msgid "Safe Updates has not yet tested whether this site can reach itself over a loopback request, which probe-tested auto-rollback depends on. Open Dashboard > Safe Updates once, or wait for the daily check."
+msgstr ""
+
+#: includes/class-site-health.php:206
+msgid "Safe Updates protection level: Monitoring only"
+msgstr ""
+
+#: includes/class-site-health.php:208
+msgid "File modifications are disallowed or snapshot storage is not writable, so Safe Updates can only watch for fatal errors after an update - it cannot snapshot or roll one back."
+msgstr ""
+
+#: includes/class-site-health.php:217
+msgid "Safe Updates protection level: Files only"
+msgstr ""
+
+#: includes/class-site-health.php:219
+msgid "Snapshots and manual rollback are available, but probe-tested auto-rollback is not, because this site could not confirm a working loopback request."
+msgstr ""
+
+#: includes/class-site-health.php:238
+msgid "Safe Updates snapshot storage is within its cap"
+msgstr ""
+
+#: includes/class-site-health.php:239
+msgid "Snapshot storage use is at or below the configured cap."
+msgstr ""
+
+#: includes/class-site-health.php:246
+msgid "Safe Updates snapshot storage is over its cap"
+msgstr ""
+
+#. translators: 1: bytes currently used, 2: configured cap in bytes.
+#: includes/class-site-health.php:249
+msgid "Snapshot storage is using %1$s bytes, over the configured cap of %2$s bytes. Old snapshots are pruned on the next daily run, or you can raise the cap or prune manually."
+msgstr ""
+
+#: includes/class-site-health.php:268
+msgid "Safe Updates has no unresolved rollback failures"
+msgstr ""
+
+#: includes/class-site-health.php:269
+msgid "No update needs attention from a failed rollback."
+msgstr ""
+
+#: includes/class-site-health.php:276
+msgid "Safe Updates has unresolved rollback failures"
+msgstr ""
+
+#. translators: %s: list of affected packages.
+#: includes/class-site-health.php:279
+msgid "These packages could not be fully rolled back after a failed update and need attention: %s."
+msgstr ""
+
+#: includes/class-site-health.php:304
+msgid "Safe Updates is missing database tables"
+msgstr ""
+
+#. translators: %s: list of table names.
+#: includes/class-site-health.php:307
+msgid "These tables do not exist, so updates are not being recorded or protected: %s. Deactivate and reactivate Dragon Safe Updates to create them; if they are still missing, the database user may lack the CREATE privilege."
+msgstr ""
+
+#: includes/class-site-health.php:317
+msgid "Safe Updates daily maintenance is not scheduled"
+msgstr ""
+
+#: includes/class-site-health.php:318
+msgid "The daily job that prunes old snapshots and history is not scheduled, so storage will keep growing. Deactivate and reactivate Dragon Safe Updates to schedule it."
+msgstr ""
+
+#: includes/class-site-health.php:325
+msgid "Safe Updates tables and daily maintenance are in place"
+msgstr ""
+
+#: includes/class-site-health.php:326
+msgid "Every table Safe Updates needs exists, and its daily maintenance job is scheduled."
+msgstr ""
+
+#: includes/class-site-health.php:357
+msgid "Safe Updates cannot encrypt snapshots, so it takes none"
+msgstr ""
+
+#: includes/class-site-health.php:370
+msgid "Safe Updates snapshots are encrypted and kept outside the web root"
+msgstr ""
+
+#: includes/class-site-health.php:371
+msgid "Every snapshot file is encrypted, and the store is in the folder set by DRAGONSAFEUPDATES_STORAGE_DIR, outside the WordPress directories."
+msgstr ""
+
+#: includes/class-site-health.php:378
+msgid "Safe Updates snapshot storage is inside the WordPress directories"
+msgstr ""
+
+#: includes/class-site-health.php:379
+msgid "Every snapshot file is encrypted, so a copy fetched from the web server cannot be read. DRAGONSAFEUPDATES_STORAGE_DIR points inside the WordPress directories, though, where the web server may serve it. Point it at a folder outside the web root."
+msgstr ""
+
+#: includes/class-site-health.php:387
+msgid "is not an absolute path"
+msgstr ""
+
+#: includes/class-site-health.php:388
+msgid "names a folder that does not exist"
+msgstr ""
+
+#: includes/class-site-health.php:389
+msgid "names a folder this site cannot write to"
+msgstr ""
+
+#. translators: %s: why the setting cannot be used, such as "is not an absolute path".
+#: includes/class-site-health.php:394
+msgid "DRAGONSAFEUPDATES_STORAGE_DIR %s, so snapshots are kept under uploads instead."
+msgstr ""
+
+#: includes/class-site-health.php:413
+msgid "Safe Updates could not check its snapshot storage over the web"
+msgstr ""
+
+#: includes/class-site-health.php:414
+msgid "Every snapshot file is encrypted. This site serves its uploads from another host, so Safe Updates did not request its snapshot store there. For defence in depth, deny access to uploads/dragon-safe-updates on the web server that holds wp-content/uploads, or set DRAGONSAFEUPDATES_STORAGE_DIR to a folder outside the web root."
+msgstr ""
+
+#: includes/class-site-health.php:446
+msgid "Safe Updates snapshot storage is listed by the web server"
+msgstr ""
+
+#: includes/class-site-health.php:447
+msgid "Safe Updates snapshot files can be fetched over the web"
+msgstr ""
+
+#: includes/class-site-health.php:448
+msgid "Every snapshot file is encrypted with a key kept in the database, so a copy fetched from the web server cannot be read. For defence in depth, stop the web server serving the store: Apache honours the .htaccess Safe Updates writes, while nginx and some other servers ignore it and need a rule denying access to uploads/dragon-safe-updates. Or set DRAGONSAFEUPDATES_STORAGE_DIR in wp-config.php to a folder outside the web root."
+msgstr ""
+
+#: includes/class-site-health.php:455
+msgid "Safe Updates snapshots are encrypted and not web-readable"
+msgstr ""
+
+#: includes/class-site-health.php:456
+msgid "Every snapshot file is encrypted, and the web server refused to list the snapshot store or to serve a test file from it."
+msgstr ""
+
+#: includes/class-site-health.php:510
+msgid "Safe Updates can read WordPress core during a rollback"
+msgstr ""
+
+#: includes/class-site-health.php:511
+msgid "The last rollback, if there was one, could check every option against the running WordPress core before restoring it."
+msgstr ""
+
+#: includes/class-site-health.php:518
+msgid "Safe Updates could not read WordPress core during the last rollback"
+msgstr ""
+
+#. translators: %s: the package that was rolled back.
+#: includes/class-site-health.php:521
+msgid "The last rollback (%s) could not finish reading the WordPress core files within its time budget, so it restored files and tables but no options. The changed options are listed in History for a manual restore. A slow disk or unreadable files under wp-includes or wp-admin are the usual cause."
+msgstr ""
+
+#: includes/class-site-health.php:544
+msgid "Safe Updates has no paused packages with a snapshot"
+msgstr ""
+
+#: includes/class-site-health.php:545
+msgid "No paused plugin or theme is waiting for a restore."
+msgstr ""
+
+#: includes/class-site-health.php:552
+msgid "Safe Updates has paused packages with a snapshot available"
+msgstr ""
+
+#. translators: %s: list of paused packages.
+#: includes/class-site-health.php:555
+msgid "These packages are paused after a fatal error and have a snapshot ready to restore: %s."
+msgstr ""
+
+#: includes/class-site-health.php:571
+msgid "Safe Updates mu-loader is current"
+msgstr ""
+
+#: includes/class-site-health.php:572
+msgid "The mu-loader is not installed, or is installed and stamped for this installation."
+msgstr ""
+
+#: includes/class-site-health.php:579
+msgid "Safe Updates mu-loader is stale"
+msgstr ""
+
+#: includes/class-site-health.php:580
+msgid "The mu-loader is stamped for a different plugin directory than this installation, likely after a move or reinstall at a new path. Reinstall the mu-loader from the Settings tab."
+msgstr ""
+
+#. translators: 1: a lead sentence, 2: one or more further sentences explaining it.
+#: includes/class-site-health.php:598
+msgctxt "sentences"
+msgid "%1$s %2$s"
+msgstr ""
+
+#. translators: 1: package slug, 2: package type, e.g. "Plugin".
+#: includes/class-site-health.php:614
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: includes/class-site-health.php:647
+msgid "Review Safe Updates settings"
+msgstr ""
+
+#. translators: %s: elapsed seconds, to one decimal place.
+#: includes/class-skin-messages.php:52
+msgid "Safe Updates: no probe targets were available (%s s)."
+msgstr ""
+
+#. translators: 1: list of probe target names, e.g. "home, login", 2: elapsed seconds, to one decimal place.
+#: includes/class-skin-messages.php:59
+msgid "Safe Updates: tested %1$s - OK (%2$s s)."
+msgstr ""
+
+#. translators: 1: package slug, 2: version rolled back from, 3: version rolled back to, 4: what went wrong, 5: the re-test result.
+#: includes/class-skin-messages.php:81
+msgid "Safe Updates rolled back %1$s %2$s -> %3$s: %4$s. Site tested again: %5$s."
+msgstr ""
+
+#: includes/class-skin-messages.php:86
+msgid "OK"
+msgstr ""
+
+#: includes/class-skin-messages.php:86
+msgid "still failing"
+msgstr ""
+
+#. translators: 1: package slug, 2: version rolled back from, 3: version rolled back to, 4: what is still wrong, 5: link to the History screen.
+#: includes/class-skin-messages.php:103
+msgid "Safe Updates could not restore %1$s %2$s -> %3$s: %4$s. Every restore step is listed under Safe Updates > History: %5$s"
+msgstr ""
+
+#. translators: 1: package slug, 2: old version, 3: new version, 4: what is wrong.
+#: includes/class-skin-messages.php:124
+msgid "Safe Updates: %1$s %2$s -> %3$s broke this site (%4$s) and was NOT rolled back."
+msgstr ""
+
+#. translators: %s: link to the History screen.
+#: includes/class-skin-messages.php:133
+msgid "Roll it back in one click under Safe Updates > History: %s"
+msgstr ""
+
+#. translators: %s: link to the History screen.
+#: includes/class-skin-messages.php:135
+msgid "There is no snapshot to roll back from. Details are under Safe Updates > History: %s"
+msgstr ""
+
+#. translators: 1: package slug, 2: version updated from, 3: version updated to.
+#: includes/class-skin-messages.php:154
+msgid "Safe Updates flagged %1$s %2$s -> %3$s for review. Nothing was rolled back - see Safe Updates > History."
+msgstr ""
+
+#. translators: 1: package slug, 2: version updated from, 3: version updated to, 4: list of what was flagged.
+#: includes/class-skin-messages.php:163
+msgid "Safe Updates flagged %1$s %2$s -> %3$s for review: %4$s. Nothing was rolled back - see Safe Updates > History."
+msgstr ""
+
+#: includes/class-skin-messages.php:179
+msgid "Safe Updates: not protected: single-file plugin. A plugin that is one file with no folder of its own cannot be snapshotted or rolled back. The update itself was not affected."
+msgstr ""
+
+#. translators: 1: probe target name, e.g. "home", 2: HTTP status code, e.g. 301.
+#: includes/class-skin-messages.php:290
+msgid "%1$s now redirects (%2$d)"
+msgstr ""
+
+#. translators: %s: probe target name, e.g. "home".
+#: includes/class-skin-messages.php:297
+msgid "%s now redirects"
+msgstr ""
+
+#. translators: %s: plugin or theme slug.
+#: includes/class-skin-messages.php:303
+msgid "tested while %s was deactivated by WordPress; install the Safe Updates loader to test deactivated packages"
+msgstr ""
+
+#: includes/class-skin-messages.php:336
+msgid "this version could not be held, so nothing will refuse it next time - hold it by hand from the Safe Updates settings"
+msgstr ""
+
+#: includes/class-skin-messages.php:346
+msgid "part of the restore did not complete"
+msgstr ""
+
+#. translators: %s: list of restore step names, e.g. "tables, options".
+#: includes/class-skin-messages.php:349
+msgid "part of the restore did not complete (%s)"
+msgstr ""
+
+#: includes/class-skin-messages.php:357
+msgid "one or more symbolic links in this package could not be recreated; the files themselves were restored"
+msgstr ""
+
+#: includes/class-skin-messages.php:367
+msgid "compared with an earlier baseline; confidence reduced"
+msgstr ""
+
+#. translators: %s: the date the cached baseline was captured.
+#: includes/class-skin-messages.php:370
+msgid "compared with a baseline captured on %s; confidence reduced"
+msgstr ""
+
+#: includes/class-skin-messages.php:383
+msgid "the restored files were verified on disk, but this server may keep running the old code until OPcache revalidates or PHP restarts"
+msgstr ""
+
+#. translators: %s: note phrases separated by semicolons, e.g. "part of the restore did not complete (tables)".
+#: includes/class-skin-messages.php:419
+msgid "Also: %s."
+msgstr ""
+
+#. translators: separator between two note phrases in a list.
+#: includes/class-skin-messages.php:421
+msgctxt "note separator"
+msgid "; "
+msgstr ""
+
+#: includes/class-skin-messages.php:438
+#: includes/class-skin-messages.php:538
+msgid "the site failed its post-update check"
+msgstr ""
+
+#. translators: 1: version the snapshot holds, 2: size on disk, e.g. "3.2 MB".
+#: includes/class-skin-messages.php:498
+msgid "Snapshot kept (%1$s, %2$s)."
+msgstr ""
+
+#. translators: %s: the fatal error's message.
+#: includes/class-skin-messages.php:524
+msgid "fatal - %s"
+msgstr ""
+
+#. translators: 1: file the fatal happened in, relative to the plugins or themes directory, 2: line number, 3: the fatal error's message.
+#: includes/class-skin-messages.php:529
+msgid "fatal in %1$s:%2$d - %3$s"
+msgstr ""
+
+#: includes/class-snapshot.php:307
+#: includes/class-snapshot.php:724
+msgid "Snapshot not found."
+msgstr ""
+
+#: includes/class-snapshot.php:313
+msgid "This snapshot has no file backup to restore."
+msgstr ""
+
+#: includes/class-snapshot.php:322
+msgid "The snapshot file failed its integrity check and was not restored."
+msgstr ""
+
+#: includes/class-snapshot.php:333
+msgid "This snapshot does not name a package directory, so its files were not restored."
+msgstr ""
+
+#: includes/class-snapshot.php:580
+msgid "This server cannot decrypt the snapshot, so it was not restored."
+msgstr ""
+
+#: includes/class-snapshot.php:600
+msgid "There is no private temporary folder outside the WordPress directories to decrypt the snapshot into, so it was not restored. Set WP_TEMP_DIR to a writable folder outside the web root."
+msgstr ""
+
+#: includes/class-snapshot.php:608
+msgid "Snapshots are only ever written encrypted, and this server's PHP has no sodium extension to encrypt them with. Updates still run, without a snapshot to roll back to. Ask your host to enable the PHP sodium extension."
+msgstr ""
+
+#: includes/class-snapshot.php:612
+msgid "Snapshots are only ever written encrypted, and the encryption key could not be read from the database. Updates still run, without a snapshot to roll back to."
+msgstr ""
+
+#: includes/class-snapshot.php:616
+msgid "Snapshots are built in a private temporary folder outside the WordPress directories, and this server has none Safe Updates can write to. Updates still run, without a snapshot to roll back to. Set WP_TEMP_DIR in wp-config.php to a writable folder outside the web root."
+msgstr ""
+
+#: includes/class-snapshot.php:741
+msgid "This snapshot has no table backup to restore."
+msgstr ""
+
+#. translators: %s: list of table names.
+#: includes/class-snapshot.php:769
+msgid "Not restored, because these tables belong to WordPress or to Dragon Safe Updates: %s"
+msgstr ""
+
+#: includes/class-snapshot.php:849
+msgid "The snapshot's table backup failed its integrity check and was not restored."
+msgstr ""
+
+#: includes/class-snapshot.php:1319
+msgid "The snapshot file could not be extracted."
+msgstr ""
+
+#: includes/class-snapshot.php:1352
+#: includes/class-snapshot.php:1369
+msgid "The restored files could not be moved into place."
+msgstr ""
+
+#: includes/class-snapshot.php:1356
+msgid "The live directory could not be moved aside; nothing was changed."
+msgstr ""
+
+#: includes/class-snapshot.php:1373
+msgid "The restored files could not be moved into place; the previous files were put back."
+msgstr ""
+
+#. translators: %s: name of the hidden directory, beside the package's own, where the previous files were left.
+#: includes/class-snapshot.php:1386
+msgid "The restored files could not be moved into place and the previous files could not be put back. The live directory is now MISSING. The previous files were left beside it, in a hidden directory named %s - rename it back by hand, or restore the snapshot again. It is kept for seven days. The full path is in the PHP error log."
+msgstr ""
+
+#: includes/class-table-dump.php:102
+msgid "The table dump file could not be opened."
+msgstr ""
+
+#: includes/class-table-dump.php:169
+msgid "The table dump file could not be closed. The disk may be full."
+msgstr ""
+
+#: includes/class-table-dump.php:219
+msgid "The table dump file could not be read."
+msgstr ""
+
+#: includes/class-table-dump.php:337
+msgid "The dump for this table could not be read, so it was left as it is."
+msgstr ""
+
+#: includes/class-table-dump.php:346
+msgid "The dump holds no CREATE TABLE statement for this table, so it was left as it is."
+msgstr ""
+
+#: includes/class-table-dump.php:603
+msgid "The table dump could not be written in full. The disk may be full."
+msgstr ""
+
+#: includes/class-upgrader-hooks.php:809
+msgid "This update was held back by an update policy."
+msgstr ""
+
+#: includes/class-upgrader-hooks.php:1878
+#: includes/class-upgrader-hooks.php:2037
+msgid "Safe Updates could not test this update. The update itself was not affected."
+msgstr ""
+
+#. translators: %s: the held version.
+#: includes/class-versions.php:451
+msgid "Safe Updates is holding version %s back, because this site was rolled back from it. Clear the hold on the Safe Updates screen to install it anyway."
+msgstr ""
+
+#: includes/class-zipper.php:164
+msgid "This site could not get write access to its own files, so nothing was restored."
+msgstr ""

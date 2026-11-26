@@ -1,0 +1,316 @@
+/**
+ * Dragon Safe Updates - only what the Dragon UI kit does not already cover:
+ * the queue progress stages, the storage bar, the inline confirm panels, the
+ * file diff, and a few muted/error text utilities.
+ *
+ * Everything structural (tabs, tables, buttons, pills, findings, empty states)
+ * comes from dragon-ui.css, which is enqueued first.
+ */
+
+.dragonsafeupdates-hidden {
+	display: none;
+}
+
+.dragonsafeupdates-muted {
+	color: var(--dragon-muted, #6b7280);
+	font-size: 12px;
+}
+
+.dragonsafeupdates-error {
+	color: var(--dragon-broken, #b91c1c);
+	font-size: 12px;
+}
+
+.dragonsafeupdates-claim {
+	max-width: 70ch;
+}
+
+.dragonsafeupdates-reasons {
+	margin: 6px 0 10px 18px;
+	list-style: disc;
+}
+
+.dragonsafeupdates-inline-form {
+	display: inline-block;
+	margin: 0 6px 0 0;
+	vertical-align: middle;
+}
+
+.dragonsafeupdates-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+/* Filters ----------------------------------------------------------------- */
+
+.dragonsafeupdates-filters {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin: 12px 0;
+}
+
+.dragonsafeupdates-filters label {
+	font-weight: 600;
+	font-size: 12px;
+}
+
+/* Queue progress ---------------------------------------------------------- */
+
+.dragonsafeupdates-progress {
+	margin: 18px 0;
+	padding: 14px 16px;
+	border: 1px solid var(--dragon-line, #e5e7eb);
+	border-radius: 8px;
+	background: var(--dragon-surface, #fff);
+}
+
+.dragonsafeupdates-packages {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dragonsafeupdates-package-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	padding: 6px 0;
+	border-bottom: 1px solid var(--dragon-line, #e5e7eb);
+}
+
+.dragonsafeupdates-stages {
+	display: inline-flex;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.dragonsafeupdates-results {
+	margin-top: 12px;
+}
+
+.dragonsafeupdates-result {
+	padding: 8px 0;
+	border-top: 1px solid var(--dragon-line, #e5e7eb);
+}
+
+.dragonsafeupdates-result strong {
+	margin-left: 8px;
+}
+
+/* Risk signals ------------------------------------------------------------ */
+
+.dragonsafeupdates-signals {
+	margin: 6px 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dragonsafeupdates-signals li {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	flex-wrap: wrap;
+	padding: 3px 0;
+}
+
+.dragonsafeupdates-signals code {
+	font-size: 11px;
+	word-break: break-all;
+}
+
+.dragonsafeupdates-risk {
+	margin-top: 6px;
+}
+
+/* Storage bar ------------------------------------------------------------- */
+
+.dragonsafeupdates-bar {
+	height: 10px;
+	width: 100%;
+	max-width: 520px;
+	border-radius: 999px;
+	background: var(--dragon-line, #e5e7eb);
+	overflow: hidden;
+}
+
+.dragonsafeupdates-bar-fill {
+	display: block;
+	height: 100%;
+	border-radius: 999px;
+	background: var(--dragon-ok, #15803d);
+}
+
+.dragonsafeupdates-bar-fill--mid {
+	background: var(--dragon-warning, #b45309);
+}
+
+.dragonsafeupdates-bar-fill--high {
+	background: var(--dragon-broken, #b91c1c);
+}
+
+/* Inline confirmation ----------------------------------------------------- */
+
+.dragon-confirm {
+	display: inline-block;
+	vertical-align: middle;
+	margin: 0 4px 4px 0;
+}
+
+.dragon-confirm > summary {
+	cursor: pointer;
+	list-style: none;
+	display: inline-block;
+}
+
+.dragon-confirm > summary::-webkit-details-marker {
+	display: none;
+}
+
+.dragon-confirm[open] > summary {
+	margin-bottom: 8px;
+}
+
+.dragon-confirm[open] {
+	display: block;
+	padding: 10px 12px;
+	border: 1px solid var(--dragon-warning, #b45309);
+	border-radius: 8px;
+	background: var(--dragon-warning-tint, #fff7ed);
+	max-width: 640px;
+}
+
+.dragonsafeupdates-option-picks {
+	margin: 8px 0;
+	max-height: 220px;
+	overflow-y: auto;
+	border: 1px solid var(--dragon-line, #e5e7eb);
+	border-radius: 6px;
+	padding: 8px 10px;
+	background: var(--dragon-surface, #fff);
+}
+
+.dragonsafeupdates-option-picks label {
+	display: block;
+	padding: 2px 0;
+	font-size: 12px;
+}
+
+/* History details --------------------------------------------------------- */
+
+.dragonsafeupdates-detail-row > td {
+	padding-top: 0;
+}
+
+.dragonsafeupdates-detail-row summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.dragonsafeupdates-row-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin-top: 10px;
+}
+
+.dragonsafeupdates-options,
+.dragonsafeupdates-steps {
+	margin: 6px 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dragonsafeupdates-options li,
+.dragonsafeupdates-steps li {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	flex-wrap: wrap;
+	padding: 2px 0;
+}
+
+.dragonsafeupdates-value {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 11px;
+	word-break: break-all;
+	color: var(--dragon-muted, #6b7280);
+}
+
+/* File diff --------------------------------------------------------------- */
+
+.dragonsafeupdates-diff {
+	margin: 16px 0;
+	padding: 14px 16px;
+	border: 1px solid var(--dragon-line, #e5e7eb);
+	border-radius: 8px;
+	background: var(--dragon-surface, #fff);
+}
+
+.dragonsafeupdates-diff table.diff {
+	width: 100%;
+	table-layout: fixed;
+	font-size: 12px;
+	margin-bottom: 14px;
+}
+
+.dragonsafeupdates-diff table.diff td {
+	word-break: break-all;
+}
+
+/* Snapshots --------------------------------------------------------------- */
+
+.dragonsafeupdates-package {
+	margin: 22px 0;
+}
+
+.dragonsafeupdates-wporg {
+	margin-top: 10px;
+	padding: 10px 12px;
+	border: 1px solid var(--dragon-line, #e5e7eb);
+	border-radius: 8px;
+}
+
+/* Dashboard widget -------------------------------------------------------- */
+
+.dragonsafeupdates-widget-list {
+	margin: 6px 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.dragonsafeupdates-widget-list li {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	flex-wrap: wrap;
+	padding: 3px 0;
+}
+
+/* Plugins-screen verdict line --------------------------------------------- */
+
+.dragonsafeupdates-row-verdict {
+	margin-top: 6px;
+	font-size: 12px;
+}
+
+/* Notices ----------------------------------------------------------------- */
+
+.dragonsafeupdates-notice .dragonsafeupdates-reasons {
+	margin-bottom: 10px;
+}
+
+.dragonsafeupdates-notice .dragonsafeupdates-trace {
+	margin: 0 0 10px;
+}
+
+.dragonsafeupdates-notice .dragonsafeupdates-trace code {
+	display: block;
+	margin-top: 6px;
+	white-space: pre-wrap;
+}
